@@ -1,0 +1,9 @@
+{
+	"name": "df-spotifyazupro",
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "b618fd1c-aff7-4291-bd9b-c3c92af676c2",
+		"tenantId": "1d0612e1-4ac8-495d-9249-3c5c5f213e39"
+	}
+}
